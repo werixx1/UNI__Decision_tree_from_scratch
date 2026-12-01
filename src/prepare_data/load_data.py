@@ -53,8 +53,7 @@ def load_and_prepare_data(file):
 # data_path = '../../data/temp_test'
 # load_and_print_data(data_path, file_format)
 
-matrix, attributes_count = load_and_prepare_data('../../data/temp_test/testowaTabDec.txt')
-print(attributes_count)
+matrix, attributes_count = load_and_prepare_data('../../data/temp_test/gielda.txt')
 
 ## ================== CALCULATING ENTROPY
 def calculate_entropy(attributes_count):
@@ -68,12 +67,43 @@ def calculate_entropy(attributes_count):
     return entropy
 
 entropy = calculate_entropy(attributes_count)
-print(entropy)
+
+## ================= CALCULATING INFORMATION FUNCTION(or whatever it is called)
+
+
+# turn into function
+result = {}
+columns_count = len(matrix[0]) - 1
+keys_names = list(attributes_count[-1].keys())
+
+for col in range(columns_count):
+    for row in matrix:
+        value = row[col]
+
+        if value not in result:
+
+            result[value] = {key: 0 for key in keys_names}
+
+        result[value][row[columns_count]] += 1
+
+
+# def calculate_function_of_information(attributes_count_list):
+#     info_f = {}
+#     decision_attributes_dict = attributes_count[-1] 
+#     for i, attribute_dict in enumerate(attributes_count_list):
+#         num_of_labels = sum(attributes_count_list[0].values())
+#         for attribute_name, count in attribute_dict.items():
+                
+#                 p = count / num_of_labels
+
+#                 info_value = p * 
+#                 print(info_value)
+#                 info_f += info_value
+#             print(info_value)
 
 
 
 
 
 
-
-
+print(result)
