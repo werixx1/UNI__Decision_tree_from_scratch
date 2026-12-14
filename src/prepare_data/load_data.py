@@ -1,6 +1,7 @@
 import os
 import glob
 import numpy as np
+import itertools
 '''
 W pierwszej kolejności konieczne jest odpowiednie wczytanie danych. 
 Zakładamy, że dane do analizy będą zapisane w postaci pliku tekstowego, przykładowo jak dane z plików ZIP:
@@ -12,6 +13,11 @@ Początkowo jest to potrzebne tylko dla atrybutu decyzyjnego, ale w przyszłośc
 wszystkich atrybutów, stąd proszę o zachowanie uniwersalnego rozwiązania.
 '''
 
+# Source - https://stackoverflow.com/a/29950752
+# Posted by dddsnn, modified by community. See post 'Timeline' for change history
+# Retrieved 2026-12-02, License - CC BY-SA 4.0
+
+np.seterr(divide='ignore')
 
 ## =========== LOADING DATA, COUNTING NUM OF CLASS LABELS (AND FEATURES COUNT)
 
@@ -87,23 +93,52 @@ for col in range(columns_count):
         result[value][row[columns_count]] += 1
 
 
-# def calculate_function_of_information(attributes_count_list):
-#     info_f = {}
-#     decision_attributes_dict = attributes_count[-1] 
-#     for i, attribute_dict in enumerate(attributes_count_list):
-#         num_of_labels = sum(attributes_count_list[0].values())
-#         for attribute_name, count in attribute_dict.items():
-                
-#                 p = count / num_of_labels
+def calculate_function_of_information(attributes_count_list, class_labels_count_dict):
+    # i am actually a genius for coming up with this (inverted impostor syndrome)
+    info_f_dict = {}
+    attributes_count_list = attributes_count_list[:-1] # skip decision attribute
 
-#                 info_value = p * 
-#                 print(info_value)
-#                 info_f += info_value
-#             print(info_value)
+    for i, attribute_dict in enumerate(attributes_count_list):
+        previous_slice_num = 0
+
+        att_num = i + 1
+        print(f'Attribute {att_num}')
+
+        number_of_possible_values = len(attribute_dict)
+        end_slice = previous_slice_num + number_of_possible_values
+        num_of_labels = sum(attributes_count_list[0].values())
+
+        dictionary_slice = dict(
+            list(attribute_dict.items())[previous_slice_num:end_slice]
+        )
+
+        previous_slice_num = end_slice
+        info_curr_att = 0
+
+        for attribute_name, count in dictionary_slice.items(): ## HERE DIVIDE ALSO BY WHICH ATTRIBUTES ARE IN CERTAIN COLUMNS!!
+
+                mnoznik = count / num_of_labels
+                classes_count_for_attribute = class_labels_count_dict[attribute_name] 
+                # ^^^ will return dictionary class name: count
+                max_occurences_of_class_for_attribute = sum(
+                     classes_count_for_attribute.values()
+                     )
+                entropy_for_attribute = 0
+                for _, count in classes_count_for_attribute.items():
+                    p = count / max_occurences_of_class_for_attribute 
+                    if p > 0:
+                         entropy_for_attribute += -p * np.log2(p)
+                    #print(f'{count} / {max_occurences_of_class_for_attribute}')
+                    else:
+                        entropy_for_attribute = 0
+                info_for_one_att_name = mnoznik * entropy_for_attribute   
+                info_curr_att += info_for_one_att_name
+        print(f'Info: {info_curr_att}')
+        info_f_dict[att_num] = info_curr_att
+        
+    return info_f_dict
 
 
+info_f_dict = calculate_function_of_information(attributes_count, result)
 
 
-
-
-print(result)
