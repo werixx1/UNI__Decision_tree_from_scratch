@@ -1,5 +1,5 @@
 File name: testowaTabDec.txt
-Entropia zbioru = 1.5304930567574824
+Entropy of data = 1.5304930567574824
 Info(a1, T) = 0.7505430557959409
 Info(a2, T) = 0.9727652780181631
 Info(a3, T) = 0.9727652780181631

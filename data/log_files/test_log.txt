@@ -1,5 +1,5 @@
 File name: test.txt
-Entropia zbioru = 1.0
+Entropy of data = 1.0
 Info(a1, T) = 0.9182958340544896
 Info(a2, T) = 1.0
 Info(a3, T) = 0.5408520829727552

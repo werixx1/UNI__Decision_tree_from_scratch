@@ -1,5 +1,5 @@
 File name: gielda.txt
-Entropia zbioru = 1.0
+Entropy of data = 1.0
 Info(a1, T) = 0.4
 Info(a2, T) = 0.8754887502163469
 Info(a3, T) = 1.0
