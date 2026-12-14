@@ -96,13 +96,14 @@ for col in range(columns_count):
 def calculate_function_of_information(attributes_count_list, class_labels_count_dict):
     # i am actually a genius for coming up with this (inverted impostor syndrome)
     info_f_dict = {}
+    mnozniki_dict = {}
     attributes_count_list = attributes_count_list[:-1] # skip decision attribute
 
     for i, attribute_dict in enumerate(attributes_count_list):
         previous_slice_num = 0
 
         att_num = i + 1
-        print(f'Attribute {att_num}')
+        #print(f'Attribute {att_num}')
 
         number_of_possible_values = len(attribute_dict)
         end_slice = previous_slice_num + number_of_possible_values
@@ -115,9 +116,12 @@ def calculate_function_of_information(attributes_count_list, class_labels_count_
         previous_slice_num = end_slice
         info_curr_att = 0
 
+        list_of_mnozniki = [] # someday these variables will be renamed promise
         for attribute_name, count in dictionary_slice.items(): ## HERE DIVIDE ALSO BY WHICH ATTRIBUTES ARE IN CERTAIN COLUMNS!!
 
                 mnoznik = count / num_of_labels
+                list_of_mnozniki.append(mnoznik)
+                #print(f'{count} / {num_of_labels}')
                 classes_count_for_attribute = class_labels_count_dict[attribute_name] 
                 # ^^^ will return dictionary class name: count
                 max_occurences_of_class_for_attribute = sum(
@@ -133,12 +137,44 @@ def calculate_function_of_information(attributes_count_list, class_labels_count_
                         entropy_for_attribute = 0
                 info_for_one_att_name = mnoznik * entropy_for_attribute   
                 info_curr_att += info_for_one_att_name
-        print(f'Info: {info_curr_att}')
+        #print(f'Info: {info_curr_att}')
         info_f_dict[att_num] = info_curr_att
+        mnozniki_dict[att_num] = list_of_mnozniki
+
         
-    return info_f_dict
+    return info_f_dict, mnozniki_dict
 
 
-info_f_dict = calculate_function_of_information(attributes_count, result)
+info_f_dict, mnozniki_dict = calculate_function_of_information(attributes_count, result)
+
+def calculate_gain(entropy, info_f_dict):
+    gain_f_dict = {}
+    for attribute_num, info in info_f_dict.items():
+        gain = entropy - info
+        gain_f_dict[attribute_num] = gain
+
+    return gain_f_dict
+
+gain_f_dict = calculate_gain(entropy, info_f_dict)    
+
+def calculate_gain_ratio(gain_f_dict, mnozniki_dict):
+     gain_ratio_f_dict = {}
+
+     for att_name, gain in gain_f_dict.items():
+          entropy_for_attribute = 0
+          for mnoznik_att_name, mnoznik_list in mnozniki_dict.items():
+               if mnoznik_att_name == att_name:
+                for mnoznik in mnoznik_list:
+                        if mnoznik > 0:
+                            entropy_for_attribute += -mnoznik * np.log2(mnoznik)
+                        else:
+                            entropy_for_attribute = 0
+          print(entropy_for_attribute)
+          gain_ratio = gain / entropy_for_attribute
+          gain_ratio_f_dict[att_name] = gain_ratio
+     return gain_ratio_f_dict
 
 
+gain_ratio_f_dict = calculate_gain_ratio(gain_f_dict, mnozniki_dict)
+print(gain_ratio_f_dict)
+               
