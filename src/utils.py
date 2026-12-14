@@ -11,13 +11,12 @@ def count_attributes(matrix, attributes_count):
             value = row[col]
 
             if value not in result[col]:
-                result[col][value] = {
-                    key: 0 for key in keys_names
-                }
+                result[col][value] = {key: 0 for key in keys_names}
 
             result[col][value][row[columns_count]] += 1
 
     return result
+
 
 ## ================== CHOOSING ATTRIBUTE BASED ON MAX GAIN RATIO VALUE
 def choose_attribute(gain_ratio_f_dict):
@@ -25,4 +24,4 @@ def choose_attribute(gain_ratio_f_dict):
     # Posted by Mark Rushakoff, modified by community. See post 'Timeline' for change history
     # Retrieved 2026-12-14, License - CC BY-SA 4.0
 
-    return max(gain_ratio_f_dict.items(), key=lambda x: x[1]) 
+    return max(gain_ratio_f_dict.items(), key=lambda x: x[1])

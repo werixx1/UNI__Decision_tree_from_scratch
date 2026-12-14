@@ -8,24 +8,22 @@ from src.information_gain import calculate_function_of_information, calculate_ga
 from src.gain_ratio import calculate_gain_ratio
 from src.utils import choose_attribute
 
-## ================== RUNNING ALGORITHM ON TEST DATA 
-def load_and_print_data(data_path, file_format=['txt']):
+
+## ================== RUNNING ALGORITHM ON TEST DATA
+def load_and_print_data(data_path, file_format=["txt"]):
     os.chdir(data_path)
-    files_list = glob.glob(('*'))
-    #glob.glob('*.{}'.format(['txt'])) + glob.glob('*.{}'.format(['data']))
-    log_dir = '../log_files'
+    files_list = glob.glob(("*"))
+    # glob.glob('*.{}'.format(['txt'])) + glob.glob('*.{}'.format(['data']))
+    log_dir = "../log_files"
     for file in files_list:
-        #log_file = os.path.splitext(file)[0] + '_log.txt'
+        # log_file = os.path.splitext(file)[0] + '_log.txt'
 
-        log_file = os.path.join(
-            log_dir,
-            os.path.splitext(file)[0] + '_log.txt'
-        )
+        log_file = os.path.join(log_dir, os.path.splitext(file)[0] + "_log.txt")
 
-        with open(log_file, 'w', encoding='utf-8') as log:
+        with open(log_file, "w", encoding="utf-8") as log:
             with redirect_stdout(log):
 
-                print(f'File name: {file}')
+                print(f"File name: {file}")
 
                 matrix, attributes_count = load_and_prepare_data(file)
                 entropy = calculate_entropy(attributes_count)
@@ -38,15 +36,13 @@ def load_and_print_data(data_path, file_format=['txt']):
 
                 gain_f_dict = calculate_gain(entropy, info_f_dict)
 
-                gain_ratio_f_dict = calculate_gain_ratio(
-                    gain_f_dict, mnozniki_dict
-                )
+                gain_ratio_f_dict = calculate_gain_ratio(gain_f_dict, mnozniki_dict)
 
                 picked_attribute = choose_attribute(gain_ratio_f_dict)
 
                 print(
-                    f'Choosed attribute {picked_attribute[0]}, '
-                    f'because of highest gain ratio: {picked_attribute[1]}'
+                    f"Choosed attribute {picked_attribute[0]}, "
+                    f"because of highest gain ratio: {picked_attribute[1]}"
                 )
 
-        print(f'Log saved: {log_file}')
+        print(f"Log saved: {log_file}")
