@@ -1,0 +1,15 @@
+File name: gielda.txt
+Entropia zbioru = 1.0
+Info(a1, T) = 0.4
+Info(a2, T) = 0.8754887502163469
+Info(a3, T) = 1.0
+Gain (a1, T) = 0.6
+Gain (a2, T) = 0.12451124978365313
+Gain (a3, T) = 0.0
+SplitInfo(a1, T) = 1.5709505944546684
+GainRatio(a1, T) = 0.3819343537078458
+SplitInfo(a2, T) = 0.9709505944546686
+GainRatio(a2, T) = 0.12823644219877584
+SplitInfo(a3, T) = 0.9709505944546686
+GainRatio(a3, T) = 0.0
+Choosed attribute 1, because of highest gain ratio: 0.3819343537078458

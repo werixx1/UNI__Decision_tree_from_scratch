@@ -1,7 +1,7 @@
 import os
 import glob
 import numpy as np
-import itertools
+from contextlib import redirect_stdout
 '''
 W pierwszej kolejności konieczne jest odpowiednie wczytanie danych. 
 Zakładamy, że dane do analizy będą zapisane w postaci pliku tekstowego, przykładowo jak dane z plików ZIP:
@@ -58,7 +58,6 @@ def calculate_entropy(attributes_count):
 
 ## ================= CALCULATING INFORMATION FUNCTION(or whatever it is called)
 
-
 # turn into function
 # result = {}
 # columns_count = len(matrix[0]) - 1
@@ -74,21 +73,42 @@ def calculate_entropy(attributes_count):
 
 #         result[value][row[columns_count]] += 1
 
+
 # move into utils and rename into sth that makes sense because tbh i really dont remember what ts does just that
 # its important fucksksc
+# def count_attributes(matrix, attributes_count):
+#     result = {}
+#     columns_count = len(matrix[0]) - 1
+#     keys_names = list(attributes_count[-1].keys())
+
+#     for col in range(columns_count):
+#         for row in matrix:
+#             value = row[col]
+
+#             if value not in result:
+#                 result[value] = {key: 0 for key in keys_names}
+
+#             result[value][row[columns_count]] += 1
+
+#     return result
+
 def count_attributes(matrix, attributes_count):
     result = {}
     columns_count = len(matrix[0]) - 1
     keys_names = list(attributes_count[-1].keys())
 
     for col in range(columns_count):
+        result[col] = {}
+
         for row in matrix:
             value = row[col]
 
-            if value not in result:
-                result[value] = {key: 0 for key in keys_names}
+            if value not in result[col]:
+                result[col][value] = {
+                    key: 0 for key in keys_names
+                }
 
-            result[value][row[columns_count]] += 1
+            result[col][value][row[columns_count]] += 1
 
     return result
 
@@ -107,7 +127,8 @@ def calculate_function_of_information(attributes_count_list, class_labels_count_
 
         number_of_possible_values = len(attribute_dict)
         end_slice = previous_slice_num + number_of_possible_values
-        num_of_labels = sum(attributes_count_list[0].values())
+        #num_of_labels = sum(attributes_count_list[0].values())
+        num_of_labels = sum(attribute_dict.values())
 
         dictionary_slice = dict(
             list(attribute_dict.items())[previous_slice_num:end_slice]
@@ -122,7 +143,8 @@ def calculate_function_of_information(attributes_count_list, class_labels_count_
                 mnoznik = count / num_of_labels
                 list_of_mnozniki.append(mnoznik)
                 #print(f'{count} / {num_of_labels}')
-                classes_count_for_attribute = class_labels_count_dict[attribute_name] 
+                classes_count_for_attribute = class_labels_count_dict[i][attribute_name]
+                #classes_count_for_attribute = class_labels_count_dict[attribute_name] 
                 # ^^^ will return dictionary class name: count
                 max_occurences_of_class_for_attribute = sum(
                      classes_count_for_attribute.values()
@@ -133,8 +155,7 @@ def calculate_function_of_information(attributes_count_list, class_labels_count_
                     if p > 0:
                          entropy_for_attribute += -p * np.log2(p)
                     #print(f'{count} / {max_occurences_of_class_for_attribute}')
-                    else:
-                        entropy_for_attribute = 0
+                    
                 info_for_one_att_name = mnoznik * entropy_for_attribute   
                 info_curr_att += info_for_one_att_name
         print(f'Info(a{att_num}, T) = {info_curr_att}')
@@ -166,7 +187,7 @@ def calculate_gain_ratio(gain_f_dict, mnozniki_dict):
                         if mnoznik > 0:
                             entropy_for_attribute += -mnoznik * np.log2(mnoznik)
                         else:
-                            entropy_for_attribute = 0
+                            gain_ratio = 0
           print(f'SplitInfo(a{att_name}, T) = {entropy_for_attribute}')
           gain_ratio = gain / entropy_for_attribute
           print(f'GainRatio(a{att_name}, T) = {gain_ratio}')
@@ -182,20 +203,58 @@ def choose_attribute(gain_ratio_f_dict):
     return max(gain_ratio_f_dict.items(), key=lambda x: x[1]) 
 
 ## ================== TESTING
-def load_and_print_data(data_path, file_format='txt'):
+def load_and_print_data(data_path, file_format=['txt']):
     os.chdir(data_path)
-    files_list = glob.glob('*.{}'.format(file_format)) 
+    files_list = glob.glob(('*'))
+    #glob.glob('*.{}'.format(['txt'])) + glob.glob('*.{}'.format(['data']))
+    log_dir = '../log_files'
     for file in files_list:
-        print(f'File name: {file}')
-        matrix, attributes_count = load_and_prepare_data(file)
-        entropy = calculate_entropy(attributes_count)
-        result = count_attributes(matrix, attributes_count)
-        info_f_dict, mnozniki_dict = calculate_function_of_information(attributes_count, result)
-        gain_f_dict = calculate_gain(entropy, info_f_dict)    
-        gain_ratio_f_dict = calculate_gain_ratio(gain_f_dict, mnozniki_dict)
-        picked_attribute = choose_attribute(gain_ratio_f_dict)
-        print(f'Choosed attribute {picked_attribute[0]}, because of highest gain ratio: {picked_attribute[1]}')
-        print('='*50)
+        #log_file = os.path.splitext(file)[0] + '_log.txt'
+
+        log_file = os.path.join(
+            log_dir,
+            os.path.splitext(file)[0] + '_log.txt'
+        )
+
+        with open(log_file, 'w', encoding='utf-8') as log:
+            with redirect_stdout(log):
+
+                print(f'File name: {file}')
+
+                matrix, attributes_count = load_and_prepare_data(file)
+                entropy = calculate_entropy(attributes_count)
+
+                result = count_attributes(matrix, attributes_count)
+
+                info_f_dict, mnozniki_dict = calculate_function_of_information(
+                    attributes_count, result
+                )
+
+                gain_f_dict = calculate_gain(entropy, info_f_dict)
+
+                gain_ratio_f_dict = calculate_gain_ratio(
+                    gain_f_dict, mnozniki_dict
+                )
+
+                picked_attribute = choose_attribute(gain_ratio_f_dict)
+
+                print(
+                    f'Choosed attribute {picked_attribute[0]}, '
+                    f'because of highest gain ratio: {picked_attribute[1]}'
+                )
+
+        print(f'Log saved: {log_file}')
+
+        # print(f'File name: {file}')
+        # matrix, attributes_count = load_and_prepare_data(file)
+        # entropy = calculate_entropy(attributes_count)
+        # result = count_attributes(matrix, attributes_count)
+        # info_f_dict, mnozniki_dict = calculate_function_of_information(attributes_count, result)
+        # gain_f_dict = calculate_gain(entropy, info_f_dict)    
+        # gain_ratio_f_dict = calculate_gain_ratio(gain_f_dict, mnozniki_dict)
+        # picked_attribute = choose_attribute(gain_ratio_f_dict)
+        # print(f'Choosed attribute {picked_attribute[0]}, because of highest gain ratio: {picked_attribute[1]}')
+        # print('='*50)
 
         
 file_format='txt'

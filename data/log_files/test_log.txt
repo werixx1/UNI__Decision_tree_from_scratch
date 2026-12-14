@@ -1,0 +1,19 @@
+File name: test.txt
+Entropia zbioru = 1.0
+Info(a1, T) = 0.9182958340544896
+Info(a2, T) = 1.0
+Info(a3, T) = 0.5408520829727552
+Info(a4, T) = 0.9182958340544896
+Gain (a1, T) = 0.08170416594551044
+Gain (a2, T) = 0.0
+Gain (a3, T) = 0.4591479170272448
+Gain (a4, T) = 0.08170416594551044
+SplitInfo(a1, T) = 1.0
+GainRatio(a1, T) = 0.08170416594551044
+SplitInfo(a2, T) = 0.9182958340544896
+GainRatio(a2, T) = 0.0
+SplitInfo(a3, T) = 0.9182958340544896
+GainRatio(a3, T) = 0.5
+SplitInfo(a4, T) = 1.0
+GainRatio(a4, T) = 0.08170416594551044
+Choosed attribute 3, because of highest gain ratio: 0.5
