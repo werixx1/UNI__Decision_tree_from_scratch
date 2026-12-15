@@ -1,4 +1,4 @@
-## ================== WHYYYY DID I MAKE THIS FUNCTION?????
+## ================== GET UNIQUE LABELS FOR EACH ATTRIBUTE
 def count_attributes(matrix, attributes_count):
     result = {}
     columns_count = len(matrix[0]) - 1

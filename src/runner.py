@@ -15,16 +15,21 @@ def load_and_print_data(data_path, file_format=["txt"]):
     # glob.glob('*.{}'.format(['txt'])) + glob.glob('*.{}'.format(['data']))
     runner_dir = os.path.dirname(os.path.abspath(__file__))
     log_dir = os.path.join(runner_dir, "..", "results/log_files")
-    image_visualisation_dir = os.path.join(runner_dir, "..", "results/image_visualisation")
+    image_visualisation_dir = os.path.join(
+        runner_dir, "..", "results/image_visualisation"
+    )
     text_viualisation_dir = os.path.join(runner_dir, "..", "results/text_visualisation")
 
     for file in files_list:
         # log_file = os.path.splitext(file)[0] + '_log.txt'
 
         log_file = os.path.join(log_dir, os.path.splitext(file)[0] + "_log.txt")
-        visualisation_image_file = os.path.join(image_visualisation_dir, os.path.splitext(file)[0] + "_visualisation")
-        visualisation_text_file = os.path.join(text_viualisation_dir, os.path.splitext(file)[0] + "_visualisation.txt")
-
+        visualisation_image_file = os.path.join(
+            image_visualisation_dir, os.path.splitext(file)[0] + "_visualisation"
+        )
+        visualisation_text_file = os.path.join(
+            text_viualisation_dir, os.path.splitext(file)[0] + "_visualisation.txt"
+        )
 
         with open(log_file, "w", encoding="utf-8") as log:
             with redirect_stdout(log):
