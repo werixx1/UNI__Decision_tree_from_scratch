@@ -3,7 +3,7 @@ def print_tree(tree, prefix="", is_last=True, branch_label=""):
     connector = "└── " if is_last else "├── "
 
     if tree["type"] == "leaf":
-        print(prefix + connector + f"{branch_label} → {tree['class']}")
+        print(prefix + connector + f"{branch_label} -> {tree['class']}")
         return
 
     attribute = tree["attribute"]
