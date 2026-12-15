@@ -11,10 +11,12 @@ def calculate_gain_ratio(gain_f_dict, mnozniki_dict):
                 for mnoznik in mnoznik_list:
                     if mnoznik > 0:
                         entropy_for_attribute += -mnoznik * np.log2(mnoznik)
-                    else:
-                        gain_ratio = 0
+
         print(f"SplitInfo(a{att_name}, T) = {entropy_for_attribute}")
-        gain_ratio = gain / entropy_for_attribute
+        if entropy_for_attribute == 0:
+            gain_ratio = 0
+        else:
+            gain_ratio = gain / entropy_for_attribute
         print(f"GainRatio(a{att_name}, T) = {gain_ratio}")
         gain_ratio_f_dict[att_name] = gain_ratio
     return gain_ratio_f_dict

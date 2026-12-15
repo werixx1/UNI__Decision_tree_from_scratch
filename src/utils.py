@@ -16,12 +16,3 @@ def count_attributes(matrix, attributes_count):
             result[col][value][row[columns_count]] += 1
 
     return result
-
-
-## ================== CHOOSING ATTRIBUTE BASED ON MAX GAIN RATIO VALUE
-def choose_attribute(gain_ratio_f_dict):
-    # Source - https://stackoverflow.com/a/3282871
-    # Posted by Mark Rushakoff, modified by community. See post 'Timeline' for change history
-    # Retrieved 2026-12-14, License - CC BY-SA 4.0
-
-    return max(gain_ratio_f_dict.items(), key=lambda x: x[1])

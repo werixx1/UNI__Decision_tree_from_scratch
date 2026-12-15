@@ -1,0 +1,406 @@
+a6 (Gain Ratio = 0.165)
+    ├── med → a4 (Gain Ratio = 0.190)
+    │   ├── more → a5 (Gain Ratio = 0.136)
+    │   │   ├── small → a1 (Gain Ratio = 0.150)
+    │   │   │   ├── vhigh → unacc
+    │   │   │   ├── high → unacc
+    │   │   │   ├── low → a2 (Gain Ratio = 0.190)
+    │   │   │   │   ├── vhigh → unacc
+    │   │   │   │   ├── high → a3 (Gain Ratio = 0.406)
+    │   │   │   │   │   ├── 5more → acc
+    │   │   │   │   │   ├── 3 → acc
+    │   │   │   │   │   ├── 4 → acc
+    │   │   │   │   │   └── 2 → unacc
+    │   │   │   │   ├── low → a3 (Gain Ratio = 0.406)
+    │   │   │   │   │   ├── 5more → acc
+    │   │   │   │   │   ├── 3 → acc
+    │   │   │   │   │   ├── 4 → acc
+    │   │   │   │   │   └── 2 → unacc
+    │   │   │   │   └── med → a3 (Gain Ratio = 0.406)
+    │   │   │   │       ├── 5more → acc
+    │   │   │   │       ├── 3 → acc
+    │   │   │   │       ├── 4 → acc
+    │   │   │   │       └── 2 → unacc
+    │   │   │   └── med → a2 (Gain Ratio = 0.274)
+    │   │   │       ├── vhigh → unacc
+    │   │   │       ├── high → unacc
+    │   │   │       ├── low → a3 (Gain Ratio = 0.406)
+    │   │   │       │   ├── 5more → acc
+    │   │   │       │   ├── 3 → acc
+    │   │   │       │   ├── 4 → acc
+    │   │   │       │   └── 2 → unacc
+    │   │   │       └── med → a3 (Gain Ratio = 0.406)
+    │   │   │           ├── 5more → acc
+    │   │   │           ├── 3 → acc
+    │   │   │           ├── 4 → acc
+    │   │   │           └── 2 → unacc
+    │   │   ├── med → a1 (Gain Ratio = 0.151)
+    │   │   │   ├── vhigh → a2 (Gain Ratio = 0.274)
+    │   │   │   │   ├── vhigh → unacc
+    │   │   │   │   ├── high → unacc
+    │   │   │   │   ├── low → a3 (Gain Ratio = 0.406)
+    │   │   │   │   │   ├── 5more → acc
+    │   │   │   │   │   ├── 3 → acc
+    │   │   │   │   │   ├── 4 → acc
+    │   │   │   │   │   └── 2 → unacc
+    │   │   │   │   └── med → a3 (Gain Ratio = 0.406)
+    │   │   │   │       ├── 5more → acc
+    │   │   │   │       ├── 3 → acc
+    │   │   │   │       ├── 4 → acc
+    │   │   │   │       └── 2 → unacc
+    │   │   │   ├── high → a2 (Gain Ratio = 0.190)
+    │   │   │   │   ├── vhigh → unacc
+    │   │   │   │   ├── high → a3 (Gain Ratio = 0.406)
+    │   │   │   │   │   ├── 5more → acc
+    │   │   │   │   │   ├── 3 → acc
+    │   │   │   │   │   ├── 4 → acc
+    │   │   │   │   │   └── 2 → unacc
+    │   │   │   │   ├── low → a3 (Gain Ratio = 0.406)
+    │   │   │   │   │   ├── 5more → acc
+    │   │   │   │   │   ├── 3 → acc
+    │   │   │   │   │   ├── 4 → acc
+    │   │   │   │   │   └── 2 → unacc
+    │   │   │   │   └── med → a3 (Gain Ratio = 0.406)
+    │   │   │   │       ├── 5more → acc
+    │   │   │   │       ├── 3 → acc
+    │   │   │   │       ├── 4 → acc
+    │   │   │   │       └── 2 → unacc
+    │   │   │   ├── low → a2 (Gain Ratio = 0.320)
+    │   │   │   │   ├── vhigh → a3 (Gain Ratio = 0.406)
+    │   │   │   │   │   ├── 5more → acc
+    │   │   │   │   │   ├── 3 → acc
+    │   │   │   │   │   ├── 4 → acc
+    │   │   │   │   │   └── 2 → unacc
+    │   │   │   │   ├── high → acc
+    │   │   │   │   ├── low → a3 (Gain Ratio = 0.406)
+    │   │   │   │   │   ├── 5more → good
+    │   │   │   │   │   ├── 3 → good
+    │   │   │   │   │   ├── 4 → good
+    │   │   │   │   │   └── 2 → acc
+    │   │   │   │   └── med → a3 (Gain Ratio = 0.406)
+    │   │   │   │       ├── 5more → good
+    │   │   │   │       ├── 3 → good
+    │   │   │   │       ├── 4 → good
+    │   │   │   │       └── 2 → acc
+    │   │   │   └── med → a2 (Gain Ratio = 0.296)
+    │   │   │       ├── vhigh → a3 (Gain Ratio = 0.406)
+    │   │   │       │   ├── 5more → acc
+    │   │   │       │   ├── 3 → acc
+    │   │   │       │   ├── 4 → acc
+    │   │   │       │   └── 2 → unacc
+    │   │   │       ├── high → a3 (Gain Ratio = 0.406)
+    │   │   │       │   ├── 5more → acc
+    │   │   │       │   ├── 3 → acc
+    │   │   │       │   ├── 4 → acc
+    │   │   │       │   └── 2 → unacc
+    │   │   │       ├── low → a3 (Gain Ratio = 0.406)
+    │   │   │       │   ├── 5more → good
+    │   │   │       │   ├── 3 → good
+    │   │   │       │   ├── 4 → good
+    │   │   │       │   └── 2 → acc
+    │   │   │       └── med → acc
+    │   │   └── big → a1 (Gain Ratio = 0.212)
+    │   │       ├── vhigh → a2 (Gain Ratio = 0.500)
+    │   │       │   ├── vhigh → unacc
+    │   │       │   ├── high → unacc
+    │   │       │   ├── low → acc
+    │   │       │   └── med → acc
+    │   │       ├── high → a2 (Gain Ratio = 0.406)
+    │   │       │   ├── vhigh → unacc
+    │   │       │   ├── high → acc
+    │   │       │   ├── low → acc
+    │   │       │   └── med → acc
+    │   │       ├── low → a2 (Gain Ratio = 0.500)
+    │   │       │   ├── vhigh → acc
+    │   │       │   ├── high → acc
+    │   │       │   ├── low → good
+    │   │       │   └── med → good
+    │   │       └── med → a2 (Gain Ratio = 0.406)
+    │   │           ├── vhigh → acc
+    │   │           ├── high → acc
+    │   │           ├── low → good
+    │   │           └── med → acc
+    │   ├── 4 → a1 (Gain Ratio = 0.132)
+    │   │   ├── vhigh → a2 (Gain Ratio = 0.156)
+    │   │   │   ├── vhigh → unacc
+    │   │   │   ├── high → unacc
+    │   │   │   ├── low → a5 (Gain Ratio = 0.421)
+    │   │   │   │   ├── small → unacc
+    │   │   │   │   ├── med → a3 (Gain Ratio = 0.500)
+    │   │   │   │   │   ├── 5more → acc
+    │   │   │   │   │   ├── 3 → unacc
+    │   │   │   │   │   ├── 4 → acc
+    │   │   │   │   │   └── 2 → unacc
+    │   │   │   │   └── big → acc
+    │   │   │   └── med → a5 (Gain Ratio = 0.421)
+    │   │   │       ├── small → unacc
+    │   │   │       ├── med → a3 (Gain Ratio = 0.500)
+    │   │   │       │   ├── 5more → acc
+    │   │   │       │   ├── 3 → unacc
+    │   │   │       │   ├── 4 → acc
+    │   │   │       │   └── 2 → unacc
+    │   │   │       └── big → acc
+    │   │   ├── high → a5 (Gain Ratio = 0.231)
+    │   │   │   ├── small → unacc
+    │   │   │   ├── med → a3 (Gain Ratio = 0.274)
+    │   │   │   │   ├── 5more → a2 (Gain Ratio = 0.406)
+    │   │   │   │   │   ├── vhigh → unacc
+    │   │   │   │   │   ├── high → acc
+    │   │   │   │   │   ├── low → acc
+    │   │   │   │   │   └── med → acc
+    │   │   │   │   ├── 3 → unacc
+    │   │   │   │   ├── 4 → a2 (Gain Ratio = 0.406)
+    │   │   │   │   │   ├── vhigh → unacc
+    │   │   │   │   │   ├── high → acc
+    │   │   │   │   │   ├── low → acc
+    │   │   │   │   │   └── med → acc
+    │   │   │   │   └── 2 → unacc
+    │   │   │   └── big → a2 (Gain Ratio = 0.406)
+    │   │   │       ├── vhigh → unacc
+    │   │   │       ├── high → acc
+    │   │   │       ├── low → acc
+    │   │   │       └── med → acc
+    │   │   ├── low → a2 (Gain Ratio = 0.274)
+    │   │   │   ├── vhigh → a5 (Gain Ratio = 0.421)
+    │   │   │   │   ├── small → unacc
+    │   │   │   │   ├── med → a3 (Gain Ratio = 0.500)
+    │   │   │   │   │   ├── 5more → acc
+    │   │   │   │   │   ├── 3 → unacc
+    │   │   │   │   │   ├── 4 → acc
+    │   │   │   │   │   └── 2 → unacc
+    │   │   │   │   └── big → acc
+    │   │   │   ├── high → acc
+    │   │   │   ├── low → a5 (Gain Ratio = 0.421)
+    │   │   │   │   ├── small → acc
+    │   │   │   │   ├── med → a3 (Gain Ratio = 0.500)
+    │   │   │   │   │   ├── 5more → good
+    │   │   │   │   │   ├── 3 → acc
+    │   │   │   │   │   ├── 4 → good
+    │   │   │   │   │   └── 2 → acc
+    │   │   │   │   └── big → good
+    │   │   │   └── med → a5 (Gain Ratio = 0.421)
+    │   │   │       ├── small → acc
+    │   │   │       ├── med → a3 (Gain Ratio = 0.500)
+    │   │   │       │   ├── 5more → good
+    │   │   │       │   ├── 3 → acc
+    │   │   │       │   ├── 4 → good
+    │   │   │       │   └── 2 → acc
+    │   │   │       └── big → good
+    │   │   └── med → a2 (Gain Ratio = 0.274)
+    │   │       ├── vhigh → a5 (Gain Ratio = 0.421)
+    │   │       │   ├── small → unacc
+    │   │       │   ├── med → a3 (Gain Ratio = 0.500)
+    │   │       │   │   ├── 5more → acc
+    │   │       │   │   ├── 3 → unacc
+    │   │       │   │   ├── 4 → acc
+    │   │       │   │   └── 2 → unacc
+    │   │       │   └── big → acc
+    │   │       ├── high → a5 (Gain Ratio = 0.421)
+    │   │       │   ├── small → unacc
+    │   │       │   ├── med → a3 (Gain Ratio = 0.500)
+    │   │       │   │   ├── 5more → acc
+    │   │       │   │   ├── 3 → unacc
+    │   │       │   │   ├── 4 → acc
+    │   │       │   │   └── 2 → unacc
+    │   │       │   └── big → acc
+    │   │       ├── low → a5 (Gain Ratio = 0.421)
+    │   │       │   ├── small → acc
+    │   │       │   ├── med → a3 (Gain Ratio = 0.500)
+    │   │       │   │   ├── 5more → good
+    │   │       │   │   ├── 3 → acc
+    │   │       │   │   ├── 4 → good
+    │   │       │   │   └── 2 → acc
+    │   │       │   └── big → good
+    │   │       └── med → acc
+    │   └── 2 → unacc
+    ├── high → a4 (Gain Ratio = 0.313)
+    │   ├── more → a1 (Gain Ratio = 0.193)
+    │   │   ├── vhigh → a2 (Gain Ratio = 0.394)
+    │   │   │   ├── vhigh → unacc
+    │   │   │   ├── high → unacc
+    │   │   │   ├── low → a3 (Gain Ratio = 0.092)
+    │   │   │   │   ├── 5more → acc
+    │   │   │   │   ├── 3 → acc
+    │   │   │   │   ├── 4 → acc
+    │   │   │   │   └── 2 → a5 (Gain Ratio = 0.579)
+    │   │   │   │       ├── small → unacc
+    │   │   │   │       ├── med → acc
+    │   │   │   │       └── big → acc
+    │   │   │   └── med → a3 (Gain Ratio = 0.092)
+    │   │   │       ├── 5more → acc
+    │   │   │       ├── 3 → acc
+    │   │   │       ├── 4 → acc
+    │   │   │       └── 2 → a5 (Gain Ratio = 0.579)
+    │   │   │           ├── small → unacc
+    │   │   │           ├── med → acc
+    │   │   │           └── big → acc
+    │   │   ├── high → a2 (Gain Ratio = 0.293)
+    │   │   │   ├── vhigh → unacc
+    │   │   │   ├── high → a3 (Gain Ratio = 0.092)
+    │   │   │   │   ├── 5more → acc
+    │   │   │   │   ├── 3 → acc
+    │   │   │   │   ├── 4 → acc
+    │   │   │   │   └── 2 → a5 (Gain Ratio = 0.579)
+    │   │   │   │       ├── small → unacc
+    │   │   │   │       ├── med → acc
+    │   │   │   │       └── big → acc
+    │   │   │   ├── low → a3 (Gain Ratio = 0.092)
+    │   │   │   │   ├── 5more → acc
+    │   │   │   │   ├── 3 → acc
+    │   │   │   │   ├── 4 → acc
+    │   │   │   │   └── 2 → a5 (Gain Ratio = 0.579)
+    │   │   │   │       ├── small → unacc
+    │   │   │   │       ├── med → acc
+    │   │   │   │       └── big → acc
+    │   │   │   └── med → a3 (Gain Ratio = 0.092)
+    │   │   │       ├── 5more → acc
+    │   │   │       ├── 3 → acc
+    │   │   │       ├── 4 → acc
+    │   │   │       └── 2 → a5 (Gain Ratio = 0.579)
+    │   │   │           ├── small → unacc
+    │   │   │           ├── med → acc
+    │   │   │           └── big → acc
+    │   │   ├── low → a2 (Gain Ratio = 0.356)
+    │   │   │   ├── vhigh → a3 (Gain Ratio = 0.092)
+    │   │   │   │   ├── 5more → acc
+    │   │   │   │   ├── 3 → acc
+    │   │   │   │   ├── 4 → acc
+    │   │   │   │   └── 2 → a5 (Gain Ratio = 0.579)
+    │   │   │   │       ├── small → unacc
+    │   │   │   │       ├── med → acc
+    │   │   │   │       └── big → acc
+    │   │   │   ├── high → a5 (Gain Ratio = 0.467)
+    │   │   │   │   ├── small → a3 (Gain Ratio = 0.406)
+    │   │   │   │   │   ├── 5more → acc
+    │   │   │   │   │   ├── 3 → acc
+    │   │   │   │   │   ├── 4 → acc
+    │   │   │   │   │   └── 2 → unacc
+    │   │   │   │   ├── med → a3 (Gain Ratio = 0.406)
+    │   │   │   │   │   ├── 5more → vgood
+    │   │   │   │   │   ├── 3 → vgood
+    │   │   │   │   │   ├── 4 → vgood
+    │   │   │   │   │   └── 2 → acc
+    │   │   │   │   └── big → vgood
+    │   │   │   ├── low → a5 (Gain Ratio = 0.467)
+    │   │   │   │   ├── small → a3 (Gain Ratio = 0.406)
+    │   │   │   │   │   ├── 5more → good
+    │   │   │   │   │   ├── 3 → good
+    │   │   │   │   │   ├── 4 → good
+    │   │   │   │   │   └── 2 → unacc
+    │   │   │   │   ├── med → a3 (Gain Ratio = 0.406)
+    │   │   │   │   │   ├── 5more → vgood
+    │   │   │   │   │   ├── 3 → vgood
+    │   │   │   │   │   ├── 4 → vgood
+    │   │   │   │   │   └── 2 → good
+    │   │   │   │   └── big → vgood
+    │   │   │   └── med → a5 (Gain Ratio = 0.467)
+    │   │   │       ├── small → a3 (Gain Ratio = 0.406)
+    │   │   │       │   ├── 5more → good
+    │   │   │       │   ├── 3 → good
+    │   │   │       │   ├── 4 → good
+    │   │   │       │   └── 2 → unacc
+    │   │   │       ├── med → a3 (Gain Ratio = 0.406)
+    │   │   │       │   ├── 5more → vgood
+    │   │   │       │   ├── 3 → vgood
+    │   │   │       │   ├── 4 → vgood
+    │   │   │       │   └── 2 → good
+    │   │   │       └── big → vgood
+    │   │   └── med → a2 (Gain Ratio = 0.374)
+    │   │       ├── vhigh → a3 (Gain Ratio = 0.092)
+    │   │       │   ├── 5more → acc
+    │   │       │   ├── 3 → acc
+    │   │       │   ├── 4 → acc
+    │   │       │   └── 2 → a5 (Gain Ratio = 0.579)
+    │   │       │       ├── small → unacc
+    │   │       │       ├── med → acc
+    │   │       │       └── big → acc
+    │   │       ├── high → a3 (Gain Ratio = 0.092)
+    │   │       │   ├── 5more → acc
+    │   │       │   ├── 3 → acc
+    │   │       │   ├── 4 → acc
+    │   │       │   └── 2 → a5 (Gain Ratio = 0.579)
+    │   │       │       ├── small → unacc
+    │   │       │       ├── med → acc
+    │   │       │       └── big → acc
+    │   │       ├── low → a5 (Gain Ratio = 0.467)
+    │   │       │   ├── small → a3 (Gain Ratio = 0.406)
+    │   │       │   │   ├── 5more → good
+    │   │       │   │   ├── 3 → good
+    │   │       │   │   ├── 4 → good
+    │   │       │   │   └── 2 → unacc
+    │   │       │   ├── med → a3 (Gain Ratio = 0.406)
+    │   │       │   │   ├── 5more → vgood
+    │   │       │   │   ├── 3 → vgood
+    │   │       │   │   ├── 4 → vgood
+    │   │       │   │   └── 2 → good
+    │   │       │   └── big → vgood
+    │   │       └── med → a5 (Gain Ratio = 0.467)
+    │   │           ├── small → a3 (Gain Ratio = 0.406)
+    │   │           │   ├── 5more → acc
+    │   │           │   ├── 3 → acc
+    │   │           │   ├── 4 → acc
+    │   │           │   └── 2 → unacc
+    │   │           ├── med → a3 (Gain Ratio = 0.406)
+    │   │           │   ├── 5more → vgood
+    │   │           │   ├── 3 → vgood
+    │   │           │   ├── 4 → vgood
+    │   │           │   └── 2 → acc
+    │   │           └── big → vgood
+    │   ├── 4 → a1 (Gain Ratio = 0.245)
+    │   │   ├── vhigh → a2 (Gain Ratio = 0.500)
+    │   │   │   ├── vhigh → unacc
+    │   │   │   ├── high → unacc
+    │   │   │   ├── low → acc
+    │   │   │   └── med → acc
+    │   │   ├── high → a2 (Gain Ratio = 0.406)
+    │   │   │   ├── vhigh → unacc
+    │   │   │   ├── high → acc
+    │   │   │   ├── low → acc
+    │   │   │   └── med → acc
+    │   │   ├── low → a2 (Gain Ratio = 0.406)
+    │   │   │   ├── vhigh → acc
+    │   │   │   ├── high → a5 (Gain Ratio = 0.421)
+    │   │   │   │   ├── small → acc
+    │   │   │   │   ├── med → a3 (Gain Ratio = 0.500)
+    │   │   │   │   │   ├── 5more → vgood
+    │   │   │   │   │   ├── 3 → acc
+    │   │   │   │   │   ├── 4 → vgood
+    │   │   │   │   │   └── 2 → acc
+    │   │   │   │   └── big → vgood
+    │   │   │   ├── low → a5 (Gain Ratio = 0.421)
+    │   │   │   │   ├── small → good
+    │   │   │   │   ├── med → a3 (Gain Ratio = 0.500)
+    │   │   │   │   │   ├── 5more → vgood
+    │   │   │   │   │   ├── 3 → good
+    │   │   │   │   │   ├── 4 → vgood
+    │   │   │   │   │   └── 2 → good
+    │   │   │   │   └── big → vgood
+    │   │   │   └── med → a5 (Gain Ratio = 0.421)
+    │   │   │       ├── small → good
+    │   │   │       ├── med → a3 (Gain Ratio = 0.500)
+    │   │   │       │   ├── 5more → vgood
+    │   │   │       │   ├── 3 → good
+    │   │   │       │   ├── 4 → vgood
+    │   │   │       │   └── 2 → good
+    │   │   │       └── big → vgood
+    │   │   └── med → a2 (Gain Ratio = 0.399)
+    │   │       ├── vhigh → acc
+    │   │       ├── high → acc
+    │   │       ├── low → a5 (Gain Ratio = 0.421)
+    │   │       │   ├── small → good
+    │   │       │   ├── med → a3 (Gain Ratio = 0.500)
+    │   │       │   │   ├── 5more → vgood
+    │   │       │   │   ├── 3 → good
+    │   │       │   │   ├── 4 → vgood
+    │   │       │   │   └── 2 → good
+    │   │       │   └── big → vgood
+    │   │       └── med → a5 (Gain Ratio = 0.421)
+    │   │           ├── small → acc
+    │   │           ├── med → a3 (Gain Ratio = 0.500)
+    │   │           │   ├── 5more → vgood
+    │   │           │   ├── 3 → acc
+    │   │           │   ├── 4 → vgood
+    │   │           │   └── 2 → acc
+    │   │           └── big → vgood
+    │   └── 2 → unacc
+    └── low → unacc
