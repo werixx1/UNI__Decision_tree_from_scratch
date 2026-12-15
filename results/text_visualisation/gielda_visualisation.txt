@@ -1,6 +1,0 @@
-a1 (Gain Ratio = 0.382)
-    ├── new -> up
-    ├── old -> down
-    └── mid -> a2 (Gain Ratio = 1.000)
-        ├── no -> up
-        └── yes -> down
