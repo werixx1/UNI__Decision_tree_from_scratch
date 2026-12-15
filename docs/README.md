@@ -1,2 +1,2 @@
 
-I will put my scanned notes here
+My messy notes explaining steps used in algorithms.
