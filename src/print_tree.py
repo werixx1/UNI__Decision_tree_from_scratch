@@ -10,7 +10,7 @@ def print_tree(tree, prefix="", is_last=True, branch_label=""):
     gain_ratio = float(tree["gain_ratio"])
 
     if branch_label:
-        print(prefix + connector + f"{branch_label} → {attribute} (Gain Ratio = {gain_ratio:.3f})")
+        print(prefix + connector + f"{branch_label} -> {attribute} (Gain Ratio = {gain_ratio:.3f})")
     else:
         print(f"{attribute} (Gain Ratio = {gain_ratio:.3f})")
 
