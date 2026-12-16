@@ -1,0 +1,201 @@
+a5 (Gain Ratio = 0.060)
+    ├── no -> a4 (Gain Ratio = 0.064)
+    │   ├── 12-14 -> no-recurrence-events
+    │   ├── 6-8 -> a1 (Gain Ratio = 1.000)
+    │   │   ├── 40-49 -> no-recurrence-events
+    │   │   └── 50-59 -> recurrence-events
+    │   ├── 3-5 -> a7 (Gain Ratio = 0.295)
+    │   │   ├── left -> recurrence-events
+    │   │   └── right -> a3 (Gain Ratio = 0.248)
+    │   │       ├── 30-34 -> recurrence-events
+    │   │       ├── 10-14 -> no-recurrence-events
+    │   │       ├── 25-29 -> a1 (Gain Ratio = 1.000)
+    │   │       │   ├── 50-59 -> no-recurrence-events
+    │   │       │   └── 60-69 -> recurrence-events
+    │   │       ├── 40-44 -> no-recurrence-events
+    │   │       └── 20-24 -> a2 (Gain Ratio = 1.000)
+    │   │           ├── premeno -> no-recurrence-events
+    │   │           └── ge40 -> recurrence-events
+    │   ├── 0-2 -> a9 (Gain Ratio = 0.029)
+    │   │   ├── no -> a8 (Gain Ratio = 0.021)
+    │   │   │   ├── right_up -> a2 (Gain Ratio = 0.188)
+    │   │   │   │   ├── lt40 -> no-recurrence-events
+    │   │   │   │   ├── premeno -> a7 (Gain Ratio = 0.341)
+    │   │   │   │   │   ├── left -> a6 (Gain Ratio = 0.474)
+    │   │   │   │   │   │   ├── 2 -> recurrence-events
+    │   │   │   │   │   │   ├── 3 -> recurrence-events
+    │   │   │   │   │   │   └── 1 -> no-recurrence-events
+    │   │   │   │   │   └── right -> a6 (Gain Ratio = 0.222)
+    │   │   │   │   │       ├── 2 -> no-recurrence-events
+    │   │   │   │   │       ├── 3 -> no-recurrence-events
+    │   │   │   │   │       └── 1 -> no-recurrence-events
+    │   │   │   │   └── ge40 -> no-recurrence-events
+    │   │   │   ├── left_up -> a3 (Gain Ratio = 0.039)
+    │   │   │   │   ├── 30-34 -> a1 (Gain Ratio = 0.227)
+    │   │   │   │   │   ├── 40-49 -> no-recurrence-events
+    │   │   │   │   │   ├── 50-59 -> no-recurrence-events
+    │   │   │   │   │   ├── 60-69 -> no-recurrence-events
+    │   │   │   │   │   └── 30-39 -> a6 (Gain Ratio = 0.274)
+    │   │   │   │   │       ├── 2 -> no-recurrence-events
+    │   │   │   │   │       └── 1 -> recurrence-events
+    │   │   │   │   ├── 15-19 -> a7 (Gain Ratio = 1.000)
+    │   │   │   │   │   ├── left -> recurrence-events
+    │   │   │   │   │   └── right -> no-recurrence-events
+    │   │   │   │   ├── 35-39 -> a1 (Gain Ratio = 1.000)
+    │   │   │   │   │   ├── 40-49 -> recurrence-events
+    │   │   │   │   │   └── 50-59 -> no-recurrence-events
+    │   │   │   │   ├── 10-14 -> no-recurrence-events
+    │   │   │   │   ├── 25-29 -> a6 (Gain Ratio = 0.231)
+    │   │   │   │   │   ├── 2 -> no-recurrence-events
+    │   │   │   │   │   ├── 3 -> a7 (Gain Ratio = 1.000)
+    │   │   │   │   │   │   ├── left -> recurrence-events
+    │   │   │   │   │   │   └── right -> no-recurrence-events
+    │   │   │   │   │   └── 1 -> no-recurrence-events
+    │   │   │   │   ├── 40-44 -> a1 (Gain Ratio = 0.363)
+    │   │   │   │   │   ├── 40-49 -> no-recurrence-events
+    │   │   │   │   │   ├── 30-39 -> recurrence-events
+    │   │   │   │   │   ├── 50-59 -> no-recurrence-events
+    │   │   │   │   │   └── 70-79 -> no-recurrence-events
+    │   │   │   │   ├── 50-54 -> recurrence-events
+    │   │   │   │   └── 20-24 -> a6 (Gain Ratio = 0.226)
+    │   │   │   │       ├── 2 -> a2 (Gain Ratio = 0.214)
+    │   │   │   │       │   ├── premeno -> no-recurrence-events
+    │   │   │   │       │   └── ge40 -> a1 (Gain Ratio = 0.375)
+    │   │   │   │       │       ├── 40-49 -> recurrence-events
+    │   │   │   │       │       ├── 50-59 -> a7 (Gain Ratio = 1.000)
+    │   │   │   │       │       │   ├── left -> recurrence-events
+    │   │   │   │       │       │   └── right -> no-recurrence-events
+    │   │   │   │       │       └── 60-69 -> no-recurrence-events
+    │   │   │   │       ├── 3 -> no-recurrence-events
+    │   │   │   │       └── 1 -> recurrence-events
+    │   │   │   ├── central -> a7 (Gain Ratio = 0.187)
+    │   │   │   │   ├── left -> no-recurrence-events
+    │   │   │   │   └── right -> a6 (Gain Ratio = 0.340)
+    │   │   │   │       ├── 2 -> a2 (Gain Ratio = 0.384)
+    │   │   │   │       │   ├── premeno -> a1 (Gain Ratio = 0.274)
+    │   │   │   │       │   │   ├── 40-49 -> no-recurrence-events
+    │   │   │   │       │   │   └── 30-39 -> no-recurrence-events
+    │   │   │   │       │   └── ge40 -> recurrence-events
+    │   │   │   │       ├── 3 -> recurrence-events
+    │   │   │   │       └── 1 -> no-recurrence-events
+    │   │   │   ├── ? -> recurrence-events
+    │   │   │   ├── left_low -> a3 (Gain Ratio = 0.058)
+    │   │   │   │   ├── 0-4 -> no-recurrence-events
+    │   │   │   │   ├── 30-34 -> no-recurrence-events
+    │   │   │   │   ├── 15-19 -> a2 (Gain Ratio = 0.114)
+    │   │   │   │   │   ├── lt40 -> no-recurrence-events
+    │   │   │   │   │   ├── premeno -> a7 (Gain Ratio = 0.072)
+    │   │   │   │   │   │   ├── left -> a6 (Gain Ratio = 0.332)
+    │   │   │   │   │   │   │   ├── 2 -> a1 (Gain Ratio = 1.000)
+    │   │   │   │   │   │   │   │   ├── 40-49 -> no-recurrence-events
+    │   │   │   │   │   │   │   │   └── 50-59 -> recurrence-events
+    │   │   │   │   │   │   │   └── 1 -> no-recurrence-events
+    │   │   │   │   │   │   └── right -> a1 (Gain Ratio = 1.000)
+    │   │   │   │   │   │       ├── 50-59 -> no-recurrence-events
+    │   │   │   │   │   │       └── 30-39 -> recurrence-events
+    │   │   │   │   │   └── ge40 -> no-recurrence-events
+    │   │   │   │   ├── 35-39 -> a1 (Gain Ratio = 0.375)
+    │   │   │   │   │   ├── 40-49 -> no-recurrence-events
+    │   │   │   │   │   ├── 50-59 -> a6 (Gain Ratio = 1.000)
+    │   │   │   │   │   │   ├── 2 -> recurrence-events
+    │   │   │   │   │   │   └── 3 -> no-recurrence-events
+    │   │   │   │   │   └── 30-39 -> recurrence-events
+    │   │   │   │   ├── 10-14 -> no-recurrence-events
+    │   │   │   │   ├── 25-29 -> a7 (Gain Ratio = 0.201)
+    │   │   │   │   │   ├── left -> no-recurrence-events
+    │   │   │   │   │   └── right -> a1 (Gain Ratio = 0.315)
+    │   │   │   │   │       ├── 40-49 -> recurrence-events
+    │   │   │   │   │       ├── 60-69 -> no-recurrence-events
+    │   │   │   │   │       └── 30-39 -> no-recurrence-events
+    │   │   │   │   ├── 40-44 -> a6 (Gain Ratio = 0.384)
+    │   │   │   │   │   ├── 2 -> a1 (Gain Ratio = 0.579)
+    │   │   │   │   │   │   ├── 40-49 -> no-recurrence-events
+    │   │   │   │   │   │   ├── 50-59 -> no-recurrence-events
+    │   │   │   │   │   │   └── 60-69 -> recurrence-events
+    │   │   │   │   │   └── 1 -> recurrence-events
+    │   │   │   │   ├── 50-54 -> no-recurrence-events
+    │   │   │   │   └── 20-24 -> a6 (Gain Ratio = 0.223)
+    │   │   │   │       ├── 2 -> no-recurrence-events
+    │   │   │   │       ├── 3 -> a1 (Gain Ratio = 1.000)
+    │   │   │   │       │   ├── 40-49 -> no-recurrence-events
+    │   │   │   │       │   └── 60-69 -> recurrence-events
+    │   │   │   │       └── 1 -> no-recurrence-events
+    │   │   │   └── right_low -> no-recurrence-events
+    │   │   └── yes -> a6 (Gain Ratio = 0.099)
+    │   │       ├── 2 -> a2 (Gain Ratio = 0.150)
+    │   │       │   ├── premeno -> a3 (Gain Ratio = 0.229)
+    │   │       │   │   ├── 40-44 -> no-recurrence-events
+    │   │       │   │   ├── 30-34 -> no-recurrence-events
+    │   │       │   │   ├── 10-14 -> no-recurrence-events
+    │   │       │   │   ├── 25-29 -> a8 (Gain Ratio = 1.000)
+    │   │       │   │   │   ├── left_up -> no-recurrence-events
+    │   │       │   │   │   └── left_low -> recurrence-events
+    │   │       │   │   ├── 45-49 -> no-recurrence-events
+    │   │       │   │   └── 50-54 -> recurrence-events
+    │   │       │   └── ge40 -> no-recurrence-events
+    │   │       ├── 3 -> a1 (Gain Ratio = 0.320)
+    │   │       │   ├── 40-49 -> no-recurrence-events
+    │   │       │   ├── 50-59 -> recurrence-events
+    │   │       │   ├── 60-69 -> a3 (Gain Ratio = 0.579)
+    │   │       │   │   ├── 25-29 -> recurrence-events
+    │   │       │   │   ├── 30-34 -> recurrence-events
+    │   │       │   │   └── 15-19 -> no-recurrence-events
+    │   │       │   └── 30-39 -> recurrence-events
+    │   │       └── 1 -> a3 (Gain Ratio = 0.500)
+    │   │           ├── 25-29 -> no-recurrence-events
+    │   │           ├── 5-9 -> no-recurrence-events
+    │   │           ├── 45-49 -> recurrence-events
+    │   │           └── 30-34 -> recurrence-events
+    │   ├── 9-11 -> recurrence-events
+    │   └── 15-17 -> no-recurrence-events
+    ├── ? -> a9 (Gain Ratio = 0.576)
+    │   ├── no -> recurrence-events
+    │   └── yes -> a3 (Gain Ratio = 0.445)
+    │       ├── 25-29 -> no-recurrence-events
+    │       ├── 30-34 -> no-recurrence-events
+    │       └── 15-19 -> recurrence-events
+    └── yes -> a6 (Gain Ratio = 0.159)
+        ├── 2 -> a3 (Gain Ratio = 0.084)
+        │   ├── 30-34 -> a8 (Gain Ratio = 0.312)
+        │   │   ├── right_low -> recurrence-events
+        │   │   ├── central -> recurrence-events
+        │   │   ├── right_up -> a4 (Gain Ratio = 0.667)
+        │   │   │   ├── 3-5 -> recurrence-events
+        │   │   │   ├── 0-2 -> recurrence-events
+        │   │   │   └── 6-8 -> no-recurrence-events
+        │   │   └── left_low -> no-recurrence-events
+        │   ├── 15-19 -> no-recurrence-events
+        │   ├── 35-39 -> no-recurrence-events
+        │   ├── 25-29 -> no-recurrence-events
+        │   ├── 40-44 -> no-recurrence-events
+        │   ├── 50-54 -> a4 (Gain Ratio = 1.000)
+        │   │   ├── 9-11 -> recurrence-events
+        │   │   └── 0-2 -> no-recurrence-events
+        │   └── 20-24 -> a1 (Gain Ratio = 0.449)
+        │       ├── 40-49 -> recurrence-events
+        │       ├── 50-59 -> no-recurrence-events
+        │       └── 30-39 -> a7 (Gain Ratio = 1.000)
+        │           ├── left -> recurrence-events
+        │           └── right -> no-recurrence-events
+        └── 3 -> a8 (Gain Ratio = 0.113)
+            ├── right_up -> recurrence-events
+            ├── left_up -> a1 (Gain Ratio = 0.309)
+            │   ├── 40-49 -> a9 (Gain Ratio = 0.459)
+            │   │   ├── no -> recurrence-events
+            │   │   └── yes -> a7 (Gain Ratio = 1.000)
+            │   │       ├── left -> recurrence-events
+            │   │       └── right -> no-recurrence-events
+            │   ├── 50-59 -> no-recurrence-events
+            │   └── 60-69 -> recurrence-events
+            ├── central -> no-recurrence-events
+            ├── left_low -> a4 (Gain Ratio = 0.160)
+            │   ├── 6-8 -> recurrence-events
+            │   ├── 3-5 -> a3 (Gain Ratio = 0.541)
+            │   │   ├── 25-29 -> recurrence-events
+            │   │   ├── 30-34 -> no-recurrence-events
+            │   │   └── 40-44 -> recurrence-events
+            │   ├── 24-26 -> recurrence-events
+            │   ├── 0-2 -> no-recurrence-events
+            │   ├── 9-11 -> recurrence-events
+            │   └── 15-17 -> recurrence-events
+            └── right_low -> recurrence-events

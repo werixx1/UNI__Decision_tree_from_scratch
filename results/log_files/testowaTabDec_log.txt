@@ -8,14 +8,42 @@ Gain (a1, T) = 0.7799500009615417
 Gain (a2, T) = 0.5577277787393194
 Gain (a3, T) = 0.5577277787393194
 Gain (a4, T) = 0.4082857823008297
-SplitInfo(a1, T) = 1.5304930567574826
-GainRatio(a1, T) = 0.5096070168485124
-SplitInfo(a2, T) = 1.5304930567574824
-GainRatio(a2, T) = 0.3644105252727686
+SplitInfo(a1, T) = 1.5304930567574824
+GainRatio(a1, T) = 0.5096070168485125
+SplitInfo(a2, T) = 1.5304930567574826
+GainRatio(a2, T) = 0.36441052527276857
 SplitInfo(a3, T) = 0.9182958340544896
 GainRatio(a3, T) = 0.6073508754546143
 SplitInfo(a4, T) = 0.9910760598382222
 GainRatio(a4, T) = 0.41196210749705325
+Choosed attribute 3, because of highest gain ratio: 0.6073508754546143
+==================================================
+Entropy of data = 1.0
+Info(a1, T) = 0.3333333333333333
+Info(a2, T) = 0.4591479170272448
+Info(a3, T) = 0.5408520829727552
+Gain (a1, T) = 0.6666666666666667
+Gain (a2, T) = 0.5408520829727552
+Gain (a3, T) = 0.4591479170272448
+SplitInfo(a1, T) = 1.584962500721156
+GainRatio(a1, T) = 0.42061983571430506
+SplitInfo(a2, T) = 1.4591479170272446
+GainRatio(a2, T) = 0.3706629579231731
+SplitInfo(a3, T) = 0.9182958340544896
+GainRatio(a3, T) = 0.5
+Choosed attribute 3, because of highest gain ratio: 0.5
+==================================================
+Entropy of data = 0.8112781244591328
+Info(a1, T) = 0.0
+Info(a2, T) = 0.5
+Gain (a1, T) = 0.8112781244591328
+Gain (a2, T) = 0.31127812445913283
+SplitInfo(a1, T) = 1.5
+GainRatio(a1, T) = 0.5408520829727552
+SplitInfo(a2, T) = 1.0
+GainRatio(a2, T) = 0.31127812445913283
+Choosed attribute 1, because of highest gain ratio: 0.5408520829727552
+==================================================
 Entropy of data = 0.9182958340544896
 Info(a1, T) = 0.0
 Info(a2, T) = 0.0
@@ -29,25 +57,5 @@ SplitInfo(a2, T) = 1.584962500721156
 GainRatio(a2, T) = 0.579380164285695
 SplitInfo(a3, T) = 0.9182958340544896
 GainRatio(a3, T) = 0.274017542121281
-Entropy of data = 1.0
-Info(a1, T) = 0.3333333333333333
-Info(a2, T) = 0.4591479170272448
-Info(a3, T) = 0.5408520829727552
-Gain (a1, T) = 0.6666666666666667
-Gain (a2, T) = 0.5408520829727552
-Gain (a3, T) = 0.4591479170272448
-SplitInfo(a1, T) = 1.584962500721156
-GainRatio(a1, T) = 0.42061983571430506
-SplitInfo(a2, T) = 1.4591479170272448
-GainRatio(a2, T) = 0.37066295792317305
-SplitInfo(a3, T) = 0.9182958340544896
-GainRatio(a3, T) = 0.5
-Entropy of data = 0.8112781244591328
-Info(a1, T) = 0.0
-Info(a2, T) = 0.5
-Gain (a1, T) = 0.8112781244591328
-Gain (a2, T) = 0.31127812445913283
-SplitInfo(a1, T) = 1.5
-GainRatio(a1, T) = 0.5408520829727552
-SplitInfo(a2, T) = 1.0
-GainRatio(a2, T) = 0.31127812445913283
+Choosed attribute 1, because of highest gain ratio: 1.0
+==================================================

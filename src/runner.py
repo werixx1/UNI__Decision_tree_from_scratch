@@ -9,7 +9,7 @@ from src.print_tree import print_tree
 
 ## ================== RUNNING ALGORITHM ON TEST DATA
 def load_and_print_data(data_path, file_format=["txt"]):
-    print(data_path)
+    #print(data_path)
     os.chdir(data_path)
     files_list = glob.glob(("*"))
     # glob.glob('*.{}'.format(['txt'])) + glob.glob('*.{}'.format(['data']))

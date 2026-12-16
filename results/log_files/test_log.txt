@@ -16,6 +16,8 @@ SplitInfo(a3, T) = 0.9182958340544896
 GainRatio(a3, T) = 0.5
 SplitInfo(a4, T) = 1.0
 GainRatio(a4, T) = 0.08170416594551044
+Choosed attribute 3, because of highest gain ratio: 0.5
+==================================================
 Entropy of data = 0.8112781244591328
 Info(a1, T) = 0.5
 Info(a2, T) = 0.5
@@ -29,6 +31,8 @@ SplitInfo(a2, T) = 1.0
 GainRatio(a2, T) = 0.31127812445913283
 SplitInfo(a3, T) = 1.0
 GainRatio(a3, T) = 0.31127812445913283
+Choosed attribute 1, because of highest gain ratio: 0.31127812445913283
+==================================================
 Entropy of data = 1.0
 Info(a1, T) = 0.0
 Info(a2, T) = 0.0
@@ -38,3 +42,5 @@ SplitInfo(a1, T) = 1.0
 GainRatio(a1, T) = 1.0
 SplitInfo(a2, T) = 1.0
 GainRatio(a2, T) = 1.0
+Choosed attribute 1, because of highest gain ratio: 1.0
+==================================================

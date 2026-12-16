@@ -57,6 +57,12 @@ def build_tree(matrix, attribute_names=None):
     best_attribute_num = picked_attribute[0]
     best_gain_ratio = picked_attribute[1]
 
+    print(
+        f'Choosed attribute {best_attribute_num}, '
+        f'because of highest gain ratio: {best_gain_ratio}'
+                )
+    print('='*50)
+
     # !!!! from project description !!!!
     # === STOP CONDITION 3: max(GainRatio) == 0
     if best_gain_ratio <= 1e-12:  # 0.000000000001
